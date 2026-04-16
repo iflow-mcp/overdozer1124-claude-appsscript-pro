@@ -1,9 +1,12 @@
 {
-    "name": "claude-appsscript-pro",
+    "name": "@iflow-mcp/overdozer1124-claude-appsscript-pro",
     "version": "3.1.0",
     "description": "Claude Apps Script Pro v3.1.0 Phase 2完成版 - 61ツール統合・AI自律開発・クロスプラットフォーム完全対応・OAuth重複実行防止・WebアプリOAuth設定・5分完全セットアップの革命的Google Apps Script開発環境",
     "main": "server.js",
     "type": "module",
+    "bin": {
+        "iflow-mcp_overdozer1124-claude-appsscript-pro": "server.js"
+    },
     "engines": {
         "node": ">=18.0.0"
     },
